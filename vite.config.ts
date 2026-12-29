@@ -44,7 +44,6 @@ export default defineConfig(({ mode }) => {
             'vendor-supabase': ['@supabase/supabase-js'],
             'vendor-query': ['@tanstack/react-query'],
             // Form and validation
-            'vendor-forms': ['react-hook-form', '@hookform/resolvers', 'zod'],
             // Utility libraries
             'vendor-utils': ['clsx', 'tailwind-merge', 'date-fns', 'class-variance-authority']
           }

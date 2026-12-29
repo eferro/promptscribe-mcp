@@ -1,7 +1,7 @@
 import { describe, it, expect, vi, beforeEach } from 'vitest';
 
 const mockInstance = {};
-const TemplateServiceMock = vi.fn(() => mockInstance);
+const TemplateServiceMock = vi.fn(function () { return mockInstance; });
 vi.mock('../services/templateService', () => ({
   TemplateService: TemplateServiceMock,
 }));
